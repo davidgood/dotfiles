@@ -1,0 +1,19 @@
+[user]
+	name = David Good
+	email = dgood@programminggoody.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
+[push]
+	autoSetupRemote = true
+[core]
+	autocrlf = input
+	pager = delta
+	editor = nano
+[delta]
+	navigate = true
+[merge]
+	conflictStyle = zdiff3
+[credential]
+	helper = secret-tool
