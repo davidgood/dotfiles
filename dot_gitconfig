@@ -1,6 +1,7 @@
 [user]
 	name = David Good
 	email = dgood@programminggoody.com
+	signingkey = BAD5C91E71E6FDF5
 [init]
 	defaultBranch = main
 [pull]
@@ -17,3 +18,7 @@
 	conflictStyle = zdiff3
 [credential]
 	helper = secret-tool
+[commit]
+	gpgsign = true
+[tag]
+	gpgSign true
