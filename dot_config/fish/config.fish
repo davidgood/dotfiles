@@ -25,5 +25,7 @@ set -gx GITHUB_CERT (gh auth token)
 set -gx HOMEASSISTANT_TOKEN (secret-tool lookup service homeassistant type token)
 set -gx SIGNOZ_API_KEY (secret-tool lookup service signoz type api_key)
 
+set -Ux GPG_TTY (tty)
+
 set -gx SSH_AUTH_SOCK "$XDG_RUNTIME_DIR/ssh-agent.socket"
 
