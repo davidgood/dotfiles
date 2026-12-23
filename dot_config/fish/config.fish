@@ -6,14 +6,15 @@
 #    # smth smth
 #end
 
-abbr -a cat "bat"
+abbr -a cat 'bat'
 abbr -a gst 'git status'
 abbr -a ga 'git add'
 abbr -a gcam 'git commit -a -m'
 abbr -a gp 'git push'
 abbr -a gl 'git pull'
 abbr -a gco 'git checkout'
-
+abbr -a cp 'cpz'
+abbr -a rm 'rmz'
 
 starship init fish | source
 
