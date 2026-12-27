@@ -15,6 +15,7 @@ abbr -a gl 'git pull'
 abbr -a gco 'git checkout'
 abbr -a cp 'cpz'
 abbr -a rm 'rmz'
+abbr -a sed 'sd'
 
 starship init fish | source
 
@@ -28,5 +29,6 @@ set -gx SIGNOZ_API_KEY (secret-tool lookup service signoz type api_key)
 
 set -Ux GPG_TTY (tty)
 
+set -gx DOTNET_ROOT $HOME/.dotnet
 set -gx SSH_AUTH_SOCK "$XDG_RUNTIME_DIR/ssh-agent.socket"
 
