@@ -17,6 +17,7 @@ abbr -a gcob 'git checkout -b'
 abbr -a cp 'cpz'
 abbr -a rm 'rmz'
 abbr -a sed 'sd'
+abbr -a src 'source ~/.config/fish/config.fish'
 
 starship init fish | source
 
